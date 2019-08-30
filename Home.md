@@ -8,9 +8,19 @@ To create a workbench for building Charms, the following tools are required:
 
 **For Ubuntu:**
 
-Recommended way to install juju is using snap.
+Juju can be installed using PPA or Snap:
+
+1. Recommended way (Juju Docs) to install juju is using **snap**.
 
 `sudo snap install juju --classic` 
+
+2. Using a **PPA** 
+
+**sudo add-apt-repository -yu ppa:juju/stable**
+**sudo apt install juju**
+
+
+
 
 
 
