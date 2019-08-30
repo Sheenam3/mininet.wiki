@@ -12,19 +12,21 @@ Juju can be installed using PPA or Snap:
 
 1. Recommended way (Juju Docs) to install juju is using **snap**.
 
+    
     `sudo snap install juju --classic`
 
 2. Using a **PPA** 
 
-    sudo add-apt-repository -yu ppa:juju/stable
-    sudo apt install juju
+   ` sudo add-apt-repository -yu ppa:juju/stable`
+
+    `sudo apt install juju`
 
 
 ## **Set up juju on local lxd**
 
 **Add lxd to newgroup**
 
-    sudo adduser $USER lxd`
+    sudo adduser $USER lxd
     newgrp lxd
 
 **Create an lxd container**
