@@ -16,8 +16,8 @@ Juju can be installed using PPA or Snap:
 
 2. Using a **PPA** 
 
-**sudo add-apt-repository -yu ppa:juju/stable**
-**sudo apt install juju**
+`sudo add-apt-repository -yu ppa:juju/stable`
+`sudo apt install juju`
 
 
 
